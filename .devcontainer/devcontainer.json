@@ -1,0 +1,44 @@
+{
+    "name": "Phaser 4 TypeScript Vite Dev Environment",
+    "image": "mcr.microsoft.com/devcontainers/typescript-node",
+    "features": {},
+    "forwardPorts": [8080],
+    "portsAttributes": {
+        "8080": {
+            "label": "Phaser Dev Server",
+            "onAutoForward": "openBrowser"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "editor.formatOnSave": true,
+                "editor.defaultFormatter": "esbenp.prettier-vscode"
+            },
+            "extensions": [
+                "mgmcdermott.vscode-language-babel",
+                "pranaygp.vscode-css-peek",
+                "oouo-diogo-perdigao.docthis",
+                "dbaeumer.vscode-eslint",
+                "GitHub.vscode-pull-request-github",
+                "GitHub.remotehub",
+                "eamodio.gitlens",
+                "Zignd.html-css-class-completion",
+                "bierner.markdown-mermaid",
+                "DavidAnson.vscode-markdownlint",
+                "howardzuo.vscode-npm-dependency",
+                "herrmannplatz.npm-dependency-links",
+                "christian-kohler.npm-intellisense",
+                "christian-kohler.path-intellisense",
+                "esbenp.prettier-vscode",
+                "ms-vscode.remote-repositories",
+                "foxundermoon.shell-format",
+                "stylelint.vscode-stylelint",
+                "jock.svg",
+                "wayou.vscode-todo-highlight",
+                "vitest.explorer"
+            ]
+        }
+    },
+    "postCreateCommand": "npm i"
+}

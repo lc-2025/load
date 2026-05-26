@@ -1,0 +1,34 @@
+{
+  "name": "load",
+  "description": "Life Of A Dev",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lc-2025/load"
+  },
+  "author": "",
+  "license": "",
+  "licenseUrl": "",
+  "bugs": {
+    "url": "https://github.com/lc-2025/load/issues"
+  },
+  "homepage": "",
+  "scripts": {
+    "dev": "vite --config vite/config.dev.mjs",
+    "build": "vite build --config vite/config.prod.mjs",
+    "lint": "eslint . && eslint . --fix",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "eslint": "^10.4.0",
+    "husky": "^9.1.7",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "^8.59.4",
+    "vite": "^6.3.1"
+  },
+  "dependencies": {
+    "phaser": "4.0.0",
+    "terser": "^5.39.0"
+  }
+}
